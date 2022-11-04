@@ -17,6 +17,6 @@ host1 and host2 \
 PubkeyAuthentication yes \
 PasswordAuthentication yes
 
-restart sshd \
+restart sshd 
 
 -in case you still don't have permissions, you need to set up new password for a new user ec2-user and then enter the machine using password and change properties for ssh
