@@ -1,6 +1,6 @@
 SSH from one instance to the other \
 host1 3.122.192.101  172.31.38.38 \
-host2 18.184.164.52  172.31.41.74 \
+host2 18.184.164.52  172.31.41.74 
 
 -on host 1 you need to create key:\
 cd .ssh/ \
